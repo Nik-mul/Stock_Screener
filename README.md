@@ -1,19 +1,24 @@
-# Stock Screener with Sector-wise Strength Analysis
+Stock Screener with Sector-wise Strength Analysis
 
-## Description
-Python-based stock screener that identifies strong stocks using sector-wise relative strength and technical analysis.
+A data-driven stock screening system built using Python that identifies high-potential trading opportunities based on sector-wise relative strength in the market. The project focuses on analyzing sector performance and filtering stocks that outperform their respective sectors and broader indices.
 
-## Features
-- Sector strength analysis
-- Stock filtering
-- Swing trading support
+It integrates technical analysis concepts such as trend identification, support/resistance levels, and volume analysis to improve stock selection accuracy. The system is designed to assist in swing trading and short- to medium-term investment decisions by focusing on strong sectors and leading stocks.
 
-## Tech Stack
-Python, Pandas, NumPy
 
-## How to Run
-1. Install dependencies
-2. Run main.py
+⚡ Features :-
+Sector-wise strength analysis
+Relative strength-based stock filtering
+Technical analysis integration (trend, support/resistance, volume)
+Focus on swing trading opportunities
+Data-driven decision making
 
-## Author
+
+🚀 Tech Stack:-
+Python
+Pandas
+NumPy
+Market Data APIs / CSV Data
+
+
+Author :-
 Nikhil Multani
